@@ -6,7 +6,13 @@ const setLang = l => {
     /* Replace all strings. */
     document.querySelectorAll('[data-i18n]').forEach(el => el.innerHTML = i18n[l][el.dataset.i18n]);
 
-   /* Update dynamic long dates. */
+    /* Replace img src paths. */
+    document.querySelectorAll('[data-i18n-src]').forEach(img => {
+        const key = img.getAttribute('data-i18n-src');
+        img.src = i18n[l][key];
+    });
+
+    /* Update dynamic long dates. */
     document.querySelectorAll('time[data-dynamic-date="long"]').forEach(timeEl => {
         if (timeEl._story) timeEl.textContent = formatLongDate(timeEl._story, l);
     });

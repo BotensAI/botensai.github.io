@@ -1,6 +1,11 @@
 /* Always use snake case for all HTML attribute keys. 4 space indentation. */
 const i18n = {
     en: {
+        /* Image paths. */
+        img_src_hero_img_our_solutions_hero: "assets/img/our_solutions/en/our_solutions_hero.png",
+        img_src_hero_img_aiot_hero: "assets/img/aiot/en/hero.png",
+
+        /* Strings. */
         button_languages_en: "EN",
         button_languages_th: "TH",
         button_languages_ja: "JA",
@@ -215,6 +220,11 @@ const i18n = {
         a_button_floating_contact: "Contact Us"
     },
     th: {
+        /* Image paths. */
+        img_src_hero_img_our_solutions_hero: "assets/img/our_solutions/th/our_solutions_hero.png",
+        img_src_hero_img_aiot_hero: "assets/img/aiot/th/hero.png",
+
+        /* Strings. */
         button_languages_en: "EN",
         button_languages_th: "TH",
         button_languages_ja: "JA",
@@ -430,6 +440,11 @@ const i18n = {
         a_button_floating_contact: "ติดต่อเรา"
     },
     ja: {
+        /* Image paths. */
+        img_src_hero_img_our_solutions_hero: "assets/img/our_solutions/en/our_solutions_hero.png",
+        img_src_hero_img_aiot_hero: "assets/img/aiot/en/hero.png",
+
+        /* Strings. */
         button_languages_en: "EN",
         button_languages_th: "TH",
         button_languages_ja: "JA",
@@ -644,6 +659,11 @@ const i18n = {
         a_button_floating_contact: "お問い合わせ"
     },
     zh: {
+        /* Image paths. */
+        img_src_hero_img_our_solutions_hero: "assets/img/our_solutions/en/our_solutions_hero.png",
+        img_src_hero_img_aiot_hero: "assets/img/aiot/en/hero.png",
+
+        /* Strings. */
         button_languages_en: "英语",
         button_languages_th: "泰语",
         button_languages_ja: "日文",
