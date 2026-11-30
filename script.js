@@ -14,6 +14,8 @@ const setLang = l => {
     /* Set active class (bold font) on selected language button. */
     document.querySelectorAll('.languages button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
 
+    syncVideoButton();
+
     /* Refresh ScrollTrigger if loaded */
     if (window.ScrollTrigger) ScrollTrigger.refresh();
 };
@@ -62,11 +64,21 @@ const articles = [...document.querySelectorAll('.article-page')].map(page => {
 /* Helper to format dates natively in en / th / ja / zh */
 function formatLongDate(story, lang = document.documentElement.lang || 'en') {
   const dateObj = new Date(story.year, story.month - 1, story.day || 1);
-  return dateObj.toLocaleDateString(lang, {
+  
+  const formatter = new Intl.DateTimeFormat(lang, {
+    calendar: 'gregory',
     year: 'numeric',
     month: 'long',
     ...(story.day ? { day: 'numeric' } : {})
   });
+
+  return formatter
+    .formatToParts(dateObj)
+    .filter(part => part.type !== 'era') // Removes "ค.ศ." from th.
+    .map(part => part.value)
+    .join('')
+    .replace(/\s+/g, ' ') // Cleans up any leftover double spaces.
+    .trim();
 }
 
 function newsLink(story) {
@@ -301,11 +313,15 @@ function headerOffset() {
   const header = document.querySelector('.site-header');
   return header ? header.offsetHeight + 16 : 0;
 }
+
 function syncVideoButton() {
+  const l = localStorage.getItem('lang') || defaultLang;
   const playing = !banner.paused;
-  videoButton.textContent = playing ? 'Pause video' : 'Play video';
+  videoButton.textContent = i18n[l][playing ? 'button_video_toggle_pause' : 'button_video_toggle_play'];
   videoButton.setAttribute('aria-label', playing ? 'Pause banner video' : 'Play banner video');
+  // videoButton.setAttribute('aria-label', i18n[l][playing ? 'video_pause_aria' : 'video_play_aria']);
 }
+
 function updateVideo() {
   const homeVisible = !document.getElementById('page-home').hidden;
   if (!homeVisible || reducedMotion.matches || videoPausedByUser) banner.pause();
