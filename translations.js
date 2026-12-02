@@ -4,6 +4,8 @@ const i18n = {
         /* Image paths. */
         img_src_hero_img_our_solutions_hero: "assets/img/our_solutions/en/our_solutions_hero.png",
         img_src_hero_img_aiot_hero: "assets/img/aiot/en/hero.png",
+        img_src_inline_img_elevator_integration: "assets/img/aiot/en/elevator_integration.png",
+        img_src_inline_img_access_control: "assets/img/aiot/en/access_control.png",
 
         /* Strings. */
         button_languages_en: "EN",
@@ -223,6 +225,8 @@ const i18n = {
         /* Image paths. */
         img_src_hero_img_our_solutions_hero: "assets/img/our_solutions/th/our_solutions_hero.png",
         img_src_hero_img_aiot_hero: "assets/img/aiot/th/hero.png",
+        img_src_inline_img_elevator_integration: "assets/img/aiot/th/elevator_integration.png",
+        img_src_inline_img_access_control: "assets/img/aiot/th/access_control.png",
 
         /* Strings. */
         button_languages_en: "EN",
@@ -443,6 +447,8 @@ const i18n = {
         /* Image paths. */
         img_src_hero_img_our_solutions_hero: "assets/img/our_solutions/en/our_solutions_hero.png",
         img_src_hero_img_aiot_hero: "assets/img/aiot/en/hero.png",
+        img_src_inline_img_elevator_integration: "assets/img/aiot/en/elevator_integration.png",
+        img_src_inline_img_access_control: "assets/img/aiot/en/access_control.png",
 
         /* Strings. */
         button_languages_en: "EN",
@@ -662,6 +668,8 @@ const i18n = {
         /* Image paths. */
         img_src_hero_img_our_solutions_hero: "assets/img/our_solutions/en/our_solutions_hero.png",
         img_src_hero_img_aiot_hero: "assets/img/aiot/en/hero.png",
+        img_src_inline_img_elevator_integration: "assets/img/aiot/en/elevator_integration.png",
+        img_src_inline_img_access_control: "assets/img/aiot/en/access_control.png",
 
         /* Strings. */
         button_languages_en: "英语",
@@ -725,7 +733,7 @@ const i18n = {
         h3_news_article_appreciation: "感谢校方的热情接待",
         p_news_article_botens: "BOTens 衷心感谢泰国东方大学及 EEC Automation Park 团队的热情接待、专业介绍与宝贵时间。",
         p_news_article_visit: "此次参访让我们有机会进一步了解泰国在机器人技术、工业自动化及智能制造领域的发展。",
-        p_news_article_botens_1: "BOTens looks forward to maintaining positive engagement and exploring potential opportunities for future collaboration.",
+        p_news_article_botens_1: "",
         a_back_link_all_1: "<span aria-hidden=\"true\">←</span> 返回全部新闻稿",
         a_back_link_all_2: "<span aria-hidden=\"true\">←</span> 返回全部新闻稿",
         span_news_type_ecosystem: "生态动态",
