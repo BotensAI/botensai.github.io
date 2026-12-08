@@ -8,6 +8,29 @@ const i18n = {
         img_src_inline_img_access_control: "assets/img/aiot/en/access_control.png",
 
         /* Strings. */
+        /** News. **/
+        /*** 2026-11-28. ***/
+        p_news_lead_on__next__: "",
+        p_news_article_the__next__: "",
+        p_news_article_mongbot__next__: "",
+        p_news_article_mongbot__next____next__: "",
+        p_news_article_botens_and_mongbotics__next__: "",
+        p_news_article_botens_and_mongbotics__next____next__: "",
+        p_news_article_botens_and_mongbotics__next____next____next__: "",
+        p_news_article_the_protocol__next__: "",
+        time_news_meta_2026_11_28: "28 November 2026",
+        h1_copy_hero_botens: "BOTens and Mongbotics Advance the Use of Autonomous Delivery Robots as Mongbotics Qualifies for the Protocol Camp Cohort 10 Final Demo",
+        p_news_lead_on: "On November 28, 2026, BOTens’ partner Mongbotics showcased its MongBot autonomous delivery robot and MongCore management platform at the Protocol Camp Cohort 10 Mid-Demo, held at DISTRICTX, FYI Center, in Bangkok, Thailand. Mongbotics advanced to the Final Demo. As Mongbotics’ partner, BOTens congratulates the team on reaching this milestone.",
+        h3_news_article_live: "Live MongBot Demonstration Shows How Hardware and Software Work Together",
+        p_news_article_the: "The Mid-Demo brought together 11 teams from Cohort 10 and six teams from Team1 to showcase their technological progress, product development achievements, and business potential. Mongbotics brought its MongBot robot to the venue, giving mentors and judges an up-close look at its latest capabilities. The team also presented its product development roadmap, business model, and approach to deploying the technology at scale.",
+        p_news_article_mongbot: "MongBot carries out autonomous delivery tasks in last-mile delivery settings. MongCore integrates delivery management and robot management into a single platform, allowing delivery tasks and robot operations to be managed together. Mongbotics demonstrated how autonomous delivery and operations management can be combined to address real-world last-mile delivery needs. The product demonstration drew the judges’ attention. One judge from Avalanche Team1 expressed interest in the project and said they would continue to follow Mongbotics’ progress.",
+        h3_news_article_both: "Both Partners Focus on Delivery Applications as They Refine the Technology and Iterate on the Products",
+        p_news_article_botens_and_mongbotics: "BOTens and Mongbotics work closely on robotic delivery and continue to support efforts to improve the robots’ capabilities. The demonstration showed how the partners aim to combine the delivery robot’s autonomous operation with the platform’s operations management capabilities to align product development with real-world delivery needs. BOTens will work with Mongbotics to refine the technology and iterate on the products, building experience in deploying last-mile delivery solutions in a wider range of real-world settings.",
+        h3_news_article_preparing: "Preparing for the Final Demo and Moving Forward with Plans to Showcase in South Korea",
+        p_news_article_the_protocol: "The Protocol Camp Cohort 10 Final Demo is expected to take place in early February 2027. At this stage, Mongbotics will focus on refining its technology, improving its products, and preparing for the Final Demo. After the Mid-Demo, the program manager also told the team about further opportunities to connect with Cohort 11 startups and explore the possibility of mentoring them. Mongbotics may travel to South Korea in September or October 2027 to showcase its product development progress.",
+        p_news_article_botens_will: "BOTens will continue working with Mongbotics, supporting the team as it brings its robotic delivery solutions from its base in Thailand to more industry events and discusses applications of autonomous delivery technology in different markets with local industry partners.",
+
+        /** Menus. **/
         button_languages_en: "EN",
         button_languages_th: "TH",
         button_languages_ja: "JA",
@@ -229,6 +252,29 @@ const i18n = {
         img_src_inline_img_access_control: "assets/img/aiot/th/access_control.png",
 
         /* Strings. */
+        /** News. **/
+        /*** 2026-11-28. ***/
+        time_news_meta_2026_11_28: "28 พฤศจิกายน 2026",
+        h1_copy_hero_botens: "BOTens ผนึกกำลัง Mongbotics ขับเคลื่อนนวัตกรรมหุ่นยนต์จัดส่งอัตโนมัติ หลัง Mongbotics ผ่านเข้าสู่รอบสุดท้ายของ Protocol Camp Cohort 10",
+        p_news_lead_on: "เมื่อวันที่ 28 พฤศจิกายน ค.ศ. 2026 ในงานนำเสนอผลงานรอบกลาง (Mid-Demo) ของโครงการ Protocol Camp Cohort 10 ณ DISTRICTX ศูนย์ FYI Center กรุงเทพมหานคร ประเทศไทย Mongbotics ซึ่งเป็นพันธมิตรด้านเทคโนโลยีของ BOTens ได้นำหุ่นยนต์จัดส่งอัตโนมัติ MongBot พร้อมแพลตฟอร์มบริหารจัดการหุ่นยนต์ MongCore มาจัดแสดงและสาธิตการทำงานจริงภายในงาน พร้อมประกาศความสำเร็จในการผ่านเข้าสู่รอบสุดท้าย (Final Demo) ของโครงการ",
+        p_news_lead_on__next__: "ในโอกาสนี้ BOTens ขอแสดงความยินดีกับทีม Mongbotics ที่สามารถผ่านเข้าสู่รอบสุดท้ายของโครงการได้สำเร็จ ซึ่งสะท้อนถึงความก้าวหน้าในการพัฒนาเทคโนโลยี ตลอดจนศักยภาพของผลิตภัณฑ์ด้านหุ่นยนต์จัดส่งอัตโนมัติและระบบบริหารจัดการหุ่นยนต์แบบครบวงจร",
+        h3_news_article_live: "สาธิตศักยภาพ MongBot และ MongCore ผ่านการทำงานร่วมกันของฮาร์ดแวร์และซอฟต์แวร์",
+        p_news_article_the: "การนำเสนอรอบกลางของ Protocol Camp Cohort 10 ในครั้งนี้ มีทีมสตาร์ตอัปจาก Cohort 10 จำนวน 11 ทีม และทีมจาก Team1 อีก 6 ทีม เข้าร่วมนำเสนอความก้าวหน้าด้านเทคโนโลยี การพัฒนาผลิตภัณฑ์ และศักยภาพทางธุรกิจต่อคณะกรรมการและผู้เชี่ยวชาญในอุตสาหกรรม",
+        p_news_article_the__next__: "Mongbotics ได้นำหุ่นยนต์ MongBot ตัวจริงมาจัดแสดง เพื่อเปิดโอกาสให้คณะกรรมการและผู้เข้าร่วมงานได้สัมผัสและประเมินความสามารถของเทคโนโลยีจากการทำงานจริง ควบคู่กับการนำเสนอแนวทางการพัฒนาผลิตภัณฑ์ โมเดลธุรกิจ และศักยภาพในการขยายการใช้งานในอนาคต",
+        p_news_article_mongbot: "MongBot เป็นหุ่นยนต์จัดส่งอัตโนมัติที่ออกแบบมาเพื่อรองรับการขนส่งในขั้นตอนสุดท้าย (Last-Mile Delivery) ขณะที่ MongCore เป็นแพลตฟอร์มซอฟต์แวร์สำหรับบริหารจัดการงานจัดส่งและควบคุมการทำงานของหุ่นยนต์ โดยรวมการจัดการภารกิจ การติดตามสถานะ และการบริหารจัดการหุ่นยนต์ไว้ในระบบเดียว",
+        p_news_article_mongbot__next__: "การทำงานร่วมกันของทั้งสองระบบสะท้อนให้เห็นถึงแนวทางการพัฒนาโซลูชัน Robotics ที่ผสานความสามารถระหว่างฮาร์ดแวร์และซอฟต์แวร์ เพื่อรองรับการปฏิบัติงานจัดส่งอัตโนมัติและการบริหารจัดการการดำเนินงานในสถานการณ์จริง",
+        p_news_article_mongbot__next____next__: "นอกจากนี้ การสาธิตผลิตภัณฑ์ยังได้รับความสนใจจากคณะกรรมการ โดยหนึ่งในคณะกรรมการจาก Avalanche Team1 ได้แสดงความสนใจในโครงการและระบุว่าจะติดตามความคืบหน้าของ Mongbotics อย่างต่อเนื่อง",
+        h3_news_article_both: "BOTens และ Mongbotics เดินหน้าพัฒนาเทคโนโลยีและยกระดับโซลูชัน Robotics สู่การใช้งานจริง",
+        p_news_article_botens_and_mongbotics: "BOTens และ Mongbotics มีความร่วมมืออย่างใกล้ชิดในการพัฒนาเทคโนโลยีหุ่นยนต์จัดส่งอัตโนมัติ โดยมุ่งเน้นการยกระดับความสามารถของระบบหุ่นยนต์และซอฟต์แวร์บริหารจัดการให้สามารถทำงานร่วมกันได้อย่างมีประสิทธิภาพ",
+        p_news_article_botens_and_mongbotics__next__: "การสาธิตในครั้งนี้เป็นอีกหนึ่งก้าวสำคัญที่แสดงให้เห็นถึงแนวทางการพัฒนาเทคโนโลยีร่วมกันระหว่างทั้งสองฝ่าย โดยมุ่งเน้นการเชื่อมโยงความสามารถด้าน Autonomous Robotics เข้ากับระบบบริหารจัดการการดำเนินงาน เพื่อพัฒนาโซลูชันที่ตอบโจทย์ความต้องการของภาคธุรกิจและการใช้งานจริง",
+        p_news_article_botens_and_mongbotics__next____next__: "ในระยะต่อไป BOTens จะร่วมกับ Mongbotics เดินหน้าปรับปรุงเทคโนโลยี พัฒนาประสิทธิภาพของผลิตภัณฑ์ และต่อยอดความสามารถของระบบอย่างต่อเนื่อง",
+        p_news_article_botens_and_mongbotics__next____next____next__: "เพื่อเพิ่มความพร้อมในการนำโซลูชันหุ่นยนต์จัดส่งอัตโนมัติไปประยุกต์ใช้ในสภาพแวดล้อมและรูปแบบการดำเนินงานที่หลากหลาย",
+        h3_news_article_preparing: "เตรียมความพร้อมสู่ Final Demo พร้อมต่อยอดความร่วมมือสู่เวทีนานาชาต",
+        p_news_article_the_protocol: "สำหรับการนำเสนอรอบสุดท้าย (Final Demo) ของ Protocol Camp Cohort 10 คาดว่าจะจัดขึ้นในช่วงต้นเดือนกุมภาพันธ์ ค.ศ. 2027 โดยในระหว่างนี้ Mongbotics จะมุ่งเน้นการพัฒนาและทดสอบประสิทธิภาพของเทคโนโลยี การยกระดับผลิตภัณฑ์ และการเตรียมความพร้อมสำหรับการนำเสนอศักยภาพของระบบผ่านการสาธิตการทำงานจริง",
+        p_news_article_the_protocol__next__: "นอกจากการนำเสนอรอบสุดท้ายแล้ว ทีมงานยังได้รับโอกาสในการต่อยอดความร่วมมือกับสตาร์ตอัปใน Cohort 11 รวมถึงการแลกเปลี่ยนองค์ความรู้และหารือถึงความเป็นไปได้ในการร่วมเป็นพี่เลี้ยงให้กับทีมผู้เข้าร่วมโครงการรุ่นถัดไป โดย Mongbotics มีแผนเข้าร่วมกิจกรรมแลกเปลี่ยนและนำเสนอความก้าวหน้าของผลิตภัณฑ์ ณ ประเทศเกาหลีใต้ ในช่วงเดือนกันยายนหรือตุลาคม ค.ศ. 2027",
+        p_news_article_botens_will: "BOTens ยังคงมุ่งมั่นสนับสนุนการพัฒนาเทคโนโลยีร่วมกับ Mongbotics พร้อมผลักดันโซลูชันหุ่นยนต์จัดส่งอัตโนมัติที่พัฒนาจากฐานการดำเนินงานในประเทศไทยให้เป็นที่รู้จักในระดับนานาชาติมากยิ่งขึ้น ตลอดจนแสวงหาโอกาสในการทำงานร่วมกับพันธมิตรภาคอุตสาหกรรม เพื่อขยายการประยุกต์ใช้เทคโนโลยี Autonomous Robotics และ Last-Mile Delivery ในตลาดต่าง ๆ ต่อไป",
+
+        /** Menus. **/
         button_languages_en: "EN",
         button_languages_th: "TH",
         button_languages_ja: "JA",
@@ -451,6 +497,29 @@ const i18n = {
         img_src_inline_img_access_control: "assets/img/aiot/en/access_control.png",
 
         /* Strings. */
+        /** News. **/
+        /*** 2026-11-28. ***/
+        p_news_lead_on__next__: "",
+        p_news_article_the__next__: "",
+        p_news_article_mongbot__next__: "",
+        p_news_article_mongbot__next____next__: "",
+        p_news_article_botens_and_mongbotics__next__: "",
+        p_news_article_botens_and_mongbotics__next____next__: "",
+        p_news_article_botens_and_mongbotics__next____next____next__: "",
+        p_news_article_the_protocol__next__: "",
+        time_news_meta_2026_11_28: "2026年11月28日",
+        h1_copy_hero_botens: "BOTensとMongboticsが自律配送ロボットの活用を推進、MongboticsはProtocol Camp Cohort 10の最終デモに進出",
+        p_news_lead_on: "2026年11月28日、タイ・バンコクのFYI Center内にあるDISTRICTXで開催されたProtocol Camp Cohort 10の中間デモで、BOTensのパートナーであるMongboticsは、自律配送ロボット「MongBot」と管理プラットフォーム「MongCore」を会場で披露し、最終デモへの進出を決めました。BOTensは、Mongboticsのパートナーとして、同チームが今回の節目を迎えたことに祝意を表します。",
+        h3_news_article_live: "MongBotの実機を披露し、ハードウェアとソフトウェアの連携を実演",
+        p_news_article_the: "今回の中間デモには、Cohort 10から11チーム、Team1から6チームが参加し、各チームが技術面での進展、製品開発の成果、事業の可能性を披露しました。MongboticsはMongBotの実機を会場に持ち込み、メンターと審査員がロボットの最新機能を間近で確認できるようにしました。あわせて、製品開発のロードマップ、ビジネスモデル、導入を大規模に展開するための考え方も紹介しました。",
+        p_news_article_mongbot: "MongBotは、ラストマイル配送の現場で自律配送を担います。MongCoreは配送管理とロボット管理を一つのプラットフォームに統合し、配送タスクとロボットの稼働を一元的に管理できるようにします。Mongboticsは、自律配送と運用管理を組み合わせ、実際のラストマイル配送のニーズに対応する方法を実演しました。製品デモは審査員の注目を集め、Avalanche Team1の審査員の一人はこのプロジェクトに関心を示し、Mongboticsの今後の進展を引き続き見守る意向を伝えました。",
+        h3_news_article_both: "配送現場に焦点を当て、両社で技術の改良と製品の継続的な改善を推進",
+        p_news_article_botens_and_mongbotics: "BOTensとMongboticsはロボット配送をめぐって緊密に連携し、ロボットの性能向上を継続的に支援しています。今回のデモでは、配送ロボットの自律稼働機能とプラットフォームの運用管理機能を組み合わせ、製品開発を実際の配送ニーズに即したものにするという、両社の連携が目指す活用の方向性を示しました。今後、BOTensはMongboticsとともに技術の改良と製品の継続的な改善を進め、ラストマイル配送ソリューションをより多様な現場に導入するための経験を蓄積していきます。",
+        h3_news_article_preparing: "最終デモに向けた準備と韓国での展示計画の推進",
+        p_news_article_the_protocol: "Protocol Camp Cohort 10の最終デモは、2027年2月上旬に開催される予定です。現段階では、Mongboticsは技術の改良と製品の最適化、最終デモの準備に注力します。中間デモの終了後、プログラム責任者は、Cohort 11のスタートアップチームと関係を築き、メンタリングを行う可能性を検討することなど、今後の交流の機会についてもチームに紹介しました。Mongboticsは2027年9月または10月に韓国を訪れ、製品開発の進捗を披露する可能性があります。",
+        p_news_article_botens_will: "BOTensは今後もMongboticsと連携し、同チームがタイを拠点としてロボット配送ソリューションをより多くの業界交流の場で紹介し、現地の業界パートナーと各市場における自律配送技術の活用について意見を交わす取り組みを支援します。",
+
+        /** Menus. **/
         button_languages_en: "EN",
         button_languages_th: "TH",
         button_languages_ja: "JA",
@@ -670,8 +739,31 @@ const i18n = {
         img_src_hero_img_aiot_hero: "assets/img/aiot/en/hero.png",
         img_src_inline_img_elevator_integration: "assets/img/aiot/en/elevator_integration.png",
         img_src_inline_img_access_control: "assets/img/aiot/en/access_control.png",
-
+        
         /* Strings. */
+        /** News. **/
+        /*** 2026-11-28. ***/
+        p_news_lead_on__next__: "",
+        p_news_article_the__next__: "",
+        p_news_article_mongbot__next__: "",
+        p_news_article_mongbot__next____next__: "",
+        p_news_article_botens_and_mongbotics__next__: "",
+        p_news_article_botens_and_mongbotics__next____next__: "",
+        p_news_article_botens_and_mongbotics__next____next____next__: "",
+        p_news_article_the_protocol__next__: "",
+        time_news_meta_2026_11_28: "2026 年 11 月 28 日",
+        h1_copy_hero_botens: "BOTens 携手 Mongbotics 推进机器人自主配送应用，Mongbotics 晋级 Protocol Camp Cohort 10 最终路演",
+        p_news_lead_on: "2026 年 11 月 28 日，在泰国曼谷 FYI Center 的 DISTRICTX 举行的 Protocol Camp Cohort 10 中期路演中，BOTens 的合作伙伴 Mongbotics 现场展示了 MongBot 自主配送机器人及 MongCore 管理平台，并成功晋级最终路演。作为 Mongbotics 的合作伙伴，BOTens 对团队取得这一阶段性成果表示祝贺。",
+        h3_news_article_live: "MongBot 实机亮相，展示软硬件协同能力",
+        p_news_article_the: "本次中期路演汇集了 Cohort 10 的 11 支团队和 Team1 的 6 支团队，集中展示各团队的技术进展、产品开发成果与商业潜力。Mongbotics 将 MongBot 实机带到现场，让导师和评委近距离了解机器人的最新能力，并同步介绍产品开发路线图、商业模式及规模化应用的思路。",
+        p_news_article_mongbot: "MongBot 面向末端配送场景，承担自主配送任务。MongCore 将配送管理与机器人管理集成在同一平台，为配送任务与机器人运行的统一管理提供支持。Mongbotics 展示了如何将自主配送与运营管理结合，回应真实场景中的末端配送需求。产品演示受到评委关注，其中一位来自 Avalanche Team1 的评委对项目表现出兴趣，并表示会持续关注 Mongbotics 的后续发展。",
+        h3_news_article_both: "聚焦配送场景，双方共同推进技术完善与产品迭代",
+        p_news_article_botens_and_mongbotics: "BOTens 与 Mongbotics 围绕机器人配送保持紧密协作，持续为机器人能力的提升提供支持。此次演示呈现了双方合作所关注的应用方向：将配送机器人的自主运行能力与平台的运营管理能力相结合，使产品开发与实际配送需求相衔接。后续，BOTens 将与Mongbotics 共同推进技术完善与产品迭代，为末端配送方案在更多实际场景中的落地积累经验。",
+        h3_news_article_preparing: "备战最终路演，推进韩国展示计划",
+        p_news_article_the_protocol: "Protocol Camp Cohort 10 最终路演预计于 2027 年 2 月上旬举行。现阶段，Mongbotics 将集中精力完善技术、优化产品并筹备最终路演。中期路演结束后，项目负责人还向团队介绍了后续交流机会，包括与 Cohort 11 的初创团队建立联系并探讨提供指导的可能性。Mongbotics 有望于 2027 年 9 月或 10 月赴韩国展示产品开发进展。",
+        p_news_article_botens_will: "BOTens 将继续与 Mongbotics 保持协作，支持其立足泰国，将机器人配送方案带到更多行业交流场合，并与当地行业伙伴探讨自主配送技术在不同市场的应用。",
+
+        /** Menus. **/
         button_languages_en: "英语",
         button_languages_th: "泰语",
         button_languages_ja: "日文",
