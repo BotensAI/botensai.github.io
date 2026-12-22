@@ -737,6 +737,30 @@ details .dropdown {
 }
 
 /* News: Latest News cards on Home, press release list on Press. A .news-open link covers each card or row and goes to the article page. */
+.news-photo-figure-adj {
+    display: flex;
+    gap: 1rem;
+}
+
+.news-photo-figure-adj figure {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.news-photo-figure-adj img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+    .news-photo-figure-adj {
+        flex-direction: column;
+    }
+}
+
 .news-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));

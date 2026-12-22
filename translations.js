@@ -9,6 +9,24 @@ const i18n = {
 
         /* Strings. */
         /** News. **/
+        /*** 2026-12-28. ***/
+        time_news_meta_2026_12_18: "18 December 2026",
+        h1_copy_hero_botens_and_burapha: "BOTENS and Burapha University Sign Memorandum of Agreement for the BOTENS × BUU Living Lab and Living AI Campus",
+        p_news_lead_chonburi: "Chonburi, Thailand, 18 December 2026 — BOTENS Robotics (Thailand) Co., Ltd. (BOTENS) and Burapha University (BUU) signed a Memorandum of Agreement (MOA) at EEC Automation Park for the BOTENS × BUU Living Lab and Living AI Campus.",
+        p_news_article_the_partners: "The partners will base the robotics Living Lab at BUU’s Faculty of Engineering. The campus pilot will address everyday delivery needs, with the testing process and operational data serving as resources for teaching and research.",
+        p_news_article_dr_pramote: "Dr. Pramote Laipradit, Head of the Department of Mechanical Engineering at BUU, delivered the welcome remarks. Javier Ong Jie Wei, Chief Operating Officer of BOTENS, and Will Cain, Chief Information Officer of BOTENS, presented the pilot project and the robot operations platform.",
+        p_news_article_javier_ong: "Javier Ong Jie Wei and Dr. Pramote Laipradit then signed the MOA on behalf of BOTENS and BUU respectively. Representatives from the Faculty of Engineering and BOTENS witnessed the signing and gathered for a group photograph after the ceremony.",
+        h3_news_article_campus: "Campus delivery trials",
+        p_news_article_the_first: "The first phase will begin at the Faculty of Engineering with site mapping, route planning and equipment commissioning. The first campus trials will focus on delivering 1909 drinking water.",
+        p_news_article_the_trials: "The trials will assess how the robots slow down and stop in crowded areas, navigate around cars and motorcycles, communicate with access control systems, pass through secured entrances and deliver orders as instructed.",
+        p_news_article_the_partners: "The partners plan to introduce upgraded equipment to improve autonomous navigation as the trials progress.",
+        h3_news_article_from_mobile: "From mobile orders to robot dispatch",
+        p_news_article_the_demonstration: "The demonstration showed how users can request a robot from a mobile phone, choose a delivery location and follow the route. Operators can dispatch robots and monitor the fleet from a central platform.",
+        p_news_article_the_platform: "The platform gives each robot a digital identity and is designed to support different types of robots. Cameras and laser sensors help the robots detect obstacles, map their surroundings and navigate campus routes.",
+        h3_news_article_practical_training: "Practical training and future collaboration",
+        p_news_article_botens_and_buu: "BOTENS and BUU plan to offer practical training at the Faculty of Engineering in robotics hardware, software, middleware, route planning and navigation. Students in engineering, computer science, logistics and business will be encouraged to participate.",
+        p_news_article_botens_plans: "BOTENS plans to offer internships and employment opportunities and will explore forming a robotics club with BUU. At the end of the first phase, the partners will review the trial results and prepare a written plan defining the scope of any expansion and how it would be implemented.",
+
         /*** 2026-11-28. ***/
         p_news_lead_on__next__: "",
         p_news_article_the__next__: "",
@@ -253,6 +271,24 @@ const i18n = {
 
         /* Strings. */
         /** News. **/
+        /*** 2026-12-28. ***/
+        time_news_meta_2026_12_18: "18 ธันวาคม 2026",
+        h1_copy_hero_botens_and_burapha: "BOTENS และมหาวิทยาลัยบูรพาลงนามบันทึกข้อตกลงความร่วมมือ BOTENS × BUU Living Lab และ Living AI Campus",
+        p_news_lead_chonburi: "ชลบุรี, ประเทศไทย, 18 ธันวาคม 2026 — บริษัท โบเทนส์ โรโบติกส์ (ประเทศไทย) จำกัด (BOTENS) และมหาวิทยาลัยบูรพา (BUU) ได้ลงนามบันทึกข้อตกลงความร่วมมือ (MOA) ณ ศูนย์ EEC Automation Park เพื่อจัดตั้ง BOTENS × BUU Living Lab และ Living AI Campus",
+        p_news_article_the_partners: "ทั้งสองฝ่ายจะจัดตั้ง Living Lab ด้านหุ่นยนต์ที่คณะวิศวกรรมศาสตร์ มหาวิทยาลัยบูรพา โดยโครงการนำร่องในมหาวิทยาลัยจะมุ่งตอบสนองความต้องการด้านการจัดส่งในชีวิตประจำวัน ทั้งนี้ กระบวนการทดสอบและข้อมูลการดำเนินงานจะถูกนำมาใช้เป็นทรัพยากรสำหรับการเรียนการสอนและการวิจัย",
+        p_news_article_dr_pramote: "ดร. ปราโมทย์ ไลประดิษฐ์ หัวหน้าภาควิชาวิศวกรรมเครื่องกล มหาวิทยาลัยบูรพา ได้กล่าวต้อนรับในพิธี ขณะที่ คุณ Javier Ong Jie Wei ประธานเจ้าหน้าที่ฝ่ายปฏิบัติการ (COO) ของ BOTENS และคุณ Will Cain ประธานเจ้าหน้าที่ฝ่ายสารสนเทศ (CIO) ของ BOTENS ได้นำเสนอโครงการนำร่องและแพลตฟอร์มการปฏิบัติการหุ่นยนต์",
+        p_news_article_javier_ong: "จากนั้น คุณ Javier Ong Jie Wei และดร. ปราโมทย์ ไลประดิษฐ์ ได้ลงนามในบันทึกข้อตกลงความร่วมมือในนามของ BOTENS และมหาวิทยาลัยบูรพา ตามลำดับ โดยมีตัวแทนจากคณะวิศวกรรมศาสตร์และ BOTENS เป็นสักขีพยานในการลงนาม และถ่ายภาพร่วมกันหลังเสร็จสิ้นพิธี",
+        h3_news_article_campus: "การทดลองจัดส่งภายในมหาวิทยาลัย",
+        p_news_article_the_first: "ระยะแรกจะเริ่มต้นที่คณะวิศวกรรมศาสตร์ ด้วยการจัดทำแผนที่พื้นที่ วางแผนเส้นทาง และติดตั้งอุปกรณ์ โดยการทดลองครั้งแรกในมหาวิทยาลัยจะมุ่งเน้นการจัดส่งน้ำดื่ม 1909",
+        p_news_article_the_trials: "การทดลองจะประเมินความสามารถของหุ่นยนต์ในการชะลอความเร็วและหยุดในพื้นที่ที่มีคนหนาแน่น หลบหลีกยานพาหนะและรถจักรยานยนต์ สื่อสารกับระบบควบคุมการเข้าออก ผ่านประตูที่มีระบบรักษาความปลอดภัย และจัดส่งตามคำสั่งที่ได้รับ",
+        p_news_article_the_partners: "ทั้งสองฝ่ายมีแผนจะนำอุปกรณ์รุ่นปรับปรุงมาใช้เพื่อเพิ่มประสิทธิภาพการนำทางอัตโนมัติตามความคืบหน้าของการทดลอง",
+        h3_news_article_from_mobile: "จากการสั่งซื้อผ่านมือถือสู่การจัดส่งด้วยหุ่นยนต์",
+        p_news_article_the_demonstration: "การสาธิตแสดงให้เห็นถึงวิธีการที่ผู้ใช้สามารถเรียกหุ่นยนต์ผ่านโทรศัพท์มือถือ เลือกจุดจัดส่ง และติดตามเส้นทางได้ ขณะที่ผู้ปฏิบัติงานสามารถสั่งการหุ่นยนต์และติดตามสถานะของกองยานจากแพลตฟอร์มกลาง",
+        p_news_article_the_platform: "แพลตฟอร์มดังกล่าวมอบอัตลักษณ์ดิจิทัลให้กับหุ่นยนต์แต่ละตัว และออกแบบมาเพื่อรองรับหุ่นยนต์หลายประเภท โดยกล้องและเซ็นเซอร์เลเซอร์จะช่วยให้หุ่นยนต์ตรวจจับสิ่งกีดขวาง จัดทำแผนที่สภาพแวดล้อม และนำทางตามเส้นทางในมหาวิทยาลัย",
+        h3_news_article_practical_training: "การฝึกอบรมเชิงปฏิบัติและการร่วมมือในอนาคต",
+        p_news_article_botens_and_buu: "BOTENS และมหาวิทยาลัยบูรพามีแผนจัดฝึกอบรมเชิงปฏิบัติที่คณะวิศวกรรมศาสตร์ ในด้านฮาร์ดแวร์ซอฟต์แวร์ มิดเดิลแวร์ การวางแผนเส้นทาง และการนำทางของหุ่นยนต์ โดยจะส่งเสริมให้นักศึกษาในสาขาวิศวกรรมศาสตร์ วิทยาการคอมพิวเตอร์ โลจิสติกส์ และธุรกิจ เข้าร่วม",
+        p_news_article_botens_plans: "BOTENS มีแผนเสนอโอกาสฝึกงานและตำแหน่งงาน และจะพิจารณาจัดตั้งชมรมหุ่นยนต์ร่วมกับมหาวิทยาลัยบูรพา เมื่อสิ้นสุดระยะแรก ทั้งสองฝ่ายจะทบทวนผลการทดลอง และจัดทำแผนเป็นลายลักษณ์อักษรเพื่อกำหนดขอบเขตและแนวทางการขยายผลต่อไป",
+
         /*** 2026-11-28. ***/
         time_news_meta_2026_11_28: "28 พฤศจิกายน 2026",
         h1_copy_hero_botens: "BOTens ผนึกกำลัง Mongbotics ขับเคลื่อนนวัตกรรมหุ่นยนต์จัดส่งอัตโนมัติ หลัง Mongbotics ผ่านเข้าสู่รอบสุดท้ายของ Protocol Camp Cohort 10",
@@ -498,6 +534,24 @@ const i18n = {
 
         /* Strings. */
         /** News. **/
+        /*** 2026-12-28. ***/
+        time_news_meta_2026_12_18: "2026年12月18日",
+        h1_copy_hero_botens_and_burapha: "BOTENSとブラパー大学、BOTENS × BUU Living LabとLiving AI Campusに関する合意覚書に署名",
+        p_news_lead_chonburi: "2026年12月18日、タイ・チョンブリー県――BOTENS Robotics (Thailand) Co., Ltd.（BOTENS）とブラパー大学（BUU）は、BOTENS × BUU Living LabとLiving AI Campusに関する合意覚書（MOA）に、EEC Automation Parkで署名しました。",
+        p_news_article_the_partners: "両者は、ロボット技術を扱うLiving LabをBUU工学部に設置します。学内の実証プロジェクトでは、日常の配送ニーズに対応し、試験の過程と運用データを教育・研究に活用します。",
+        p_news_article_dr_pramote: "BUU機械工学科長のPramote Laipradit博士が歓迎の挨拶を述べました。BOTENSの最高執行責任者であるJavier Ong Jie Wei氏とBOTENSの最高情報責任者であるWill Cain氏が、実証プロジェクトとロボット運用プラットフォームを紹介しました。",
+        p_news_article_javier_ong: "続いて、Javier Ong Jie Wei氏とPramote Laipradit博士は、それぞれBOTENSとBUUを代表してMOAに署名しました。工学部とBOTENSの代表者が署名に立ち会い、式典終了後に集合写真を撮影しました。",
+        h3_news_article_campus: "学内配送試験",
+        p_news_article_the_first: "第1段階は工学部で、現地の地図作成、経路計画、機器の試運転と調整から始めます。最初の学内試験では、1909の飲料水の配送に重点を置きます。",
+        p_news_article_the_trials: "試験では、混雑した場所での減速・停止、自動車やオートバイの回避、入退館管理システムとの通信、通行が管理された出入口の通過、指示に沿った注文品の配送について、ロボットがそれぞれどのように対応するかを評価します。",
+        p_news_article_the_partners: "両者は、試験の進展に合わせて改良型の機器を導入し、自律走行機能の向上を図る予定です。",
+        h3_news_article_from_mobile: "携帯電話での注文からロボットの配車まで",
+        p_news_article_the_demonstration: "実演では、利用者が携帯電話からロボットを呼び出し、配送先を選び、ロボットの走行経路を追跡する方法が示されました。運用担当者は、一元管理プラットフォームからロボットを配車し、ロボット群の稼働状況を監視できます。",
+        p_news_article_the_platform: "このプラットフォームは各ロボットにデジタルIDを付与し、さまざまなタイプのロボットに対応できるよう設計されています。カメラとレーザーセンサーは、ロボットによる障害物の検知、周辺環境の地図作成、キャンパス内の経路でのナビゲーションを支援します。",
+        h3_news_article_practical_training: "実践研修と今後の連携",
+        p_news_article_botens_and_buu: "BOTENSとBUUは、工学部でロボットのハードウェア、ソフトウェア、ミドルウェア、経路計画、ナビゲーションに関する実践研修を実施する予定です。工学、コンピューター科学、物流、ビジネスを学ぶ学生に参加を呼びかけます。",
+        p_news_article_botens_plans: "BOTENSはインターンシップと就業の機会を提供する予定で、また、BUUとともにロボットクラブを設立する可能性を検討します。第1段階の終了時には、両者が試験結果を検討し、拡大を行う場合の範囲と実施方法を定めた計画を書面にまとめます。",
+
         /*** 2026-11-28. ***/
         p_news_lead_on__next__: "",
         p_news_article_the__next__: "",
@@ -742,6 +796,24 @@ const i18n = {
         
         /* Strings. */
         /** News. **/
+        /*** 2026-12-28. ***/
+        time_news_meta_2026_12_18: "2026年12月18日",
+        h1_copy_hero_botens_and_burapha: "BOTens 与东方大学就 BOTens × BUU Living Lab 和 Living AI Campus 签署合作协议",
+        p_news_lead_chonburi: "2026年12月18日，泰国春武里府——BOTENS Robotics (Thailand) Co., Ltd.（BOTens）与东方大学（BUU）在 EEC Automation Park 就 BOTens × BUU Living Lab 和 Living AI Campus 签署合作协议（MOA）。",
+        p_news_article_the_partners: "双方将把机器人 Living Lab 设在 BUU 工程学院。校园试点项目将面向日常配送需求开展，试验过程和运营数据将作为教学与科研资源。",
+        p_news_article_dr_pramote: "首先，BUU 机械工程系主任 Pramote Laipradit 博士致欢迎辞。BOTens 首席运营官 Javier Ong Jie Wei 和 BOTens 首席信息官 Will Cain 介绍了试点项目和机器人运营平台。",
+        p_news_article_javier_ong: "随后，Javier Ong Jie Wei 与 Pramote Laipradit 博士分别代表 BOTens 和 BUU 签署 MOA。工程学院与 BOTens 的代表见证了签署过程，并在仪式结束后合影。",
+        h3_news_article_campus: "校园配送试验",
+        p_news_article_the_first: "第一阶段将在工程学院启动，首先开展场地测绘、路线规划和设备调试。首轮校园试验将以配送1909 饮用水为重点。",
+        p_news_article_the_trials: "试验将评估机器人如何在人员密集区域减速和停车、绕行汽车和摩托车、与门禁系统通信、通过设有门禁的出入口，并按指令完成订单配送。",
+        p_news_article_the_partners: "随着试验推进，双方计划引入升级后的设备，以改善机器人的自主导航功能。",
+        h3_news_article_from_mobile: "从手机下单到机器人调度",
+        p_news_article_the_demonstration: "演示中，用户可通过手机呼叫机器人、选择配送地点并跟踪机器人的行驶路线。运营人员可通过统一平台调度机器人并监控机器人车队。",
+        p_news_article_the_platform: "平台为每台机器人分配数字身份，在设计上支持接入不同类型的机器人。摄像头和激光传感器帮助机器人探测障碍物、绘制周边环境地图，并沿校园路线导航行驶。",
+        h3_news_article_practical_training: "实践培训与未来合作",
+        p_news_article_botens_and_buu: "BOTens 和 BUU 计划在工程学院开展实训，内容涵盖机器人硬件、软件、中间件、路线规划和导航，并鼓励工程、计算机科学、物流和商科专业的学生参与。",
+        p_news_article_botens_plans: "BOTens 计划提供实习和就业机会，并将与 BUU 探讨成立机器人俱乐部。第一阶段结束时，双方将评估试验结果，并制定书面计划，明确后续可能扩展的范围及实施方式。",
+
         /*** 2026-11-28. ***/
         p_news_lead_on__next__: "",
         p_news_article_the__next__: "",
